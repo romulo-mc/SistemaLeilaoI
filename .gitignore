@@ -1,0 +1,14 @@
+venv/.env
+/venv/
+*.env
+
+/Dados/
+*.db
+*.sqlite3
+
+__pycache__/
+*.pyc
+
+build/
+dist/
+*.spec
